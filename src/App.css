@@ -1,0 +1,28 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.add {
+  height: 2em;
+}
+
+.node {
+  padding: 10px;
+  width: 80px;
+  border: 2px solid #12971d;
+  border-radius: 8px;
+  /* background-color: blue; */
+  cursor: pointer;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.node:hover {
+  filter: drop-shadow(0 0 3em #09e941aa);
+  border: 2px solid #09df1b;
+}
+.node.react:hover {
+  filter: drop-shadow(0 0 3em #0eac3daa);
+}
